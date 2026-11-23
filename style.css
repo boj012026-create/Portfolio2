@@ -192,6 +192,11 @@ a { color: var(--accent); }
 
 /* 5. FORSIDE --------------------------------------------- */
 .hero { padding-top: var(--space-lg); }
+.hero__text {
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+}
 .hero__inner { display: grid; gap: var(--space-xl); align-items: center; }
 
 .hero__title { font-size: clamp(2.6rem, 7vw, 4.25rem); }
