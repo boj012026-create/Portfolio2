@@ -59,7 +59,7 @@
   --space-sm: 1rem;
   --space-md: 1.5rem;
   --space-lg: 3rem;
-  --space-xl: 5rem;
+  --space-xl: 8rem;
   --gutter: clamp(1.25rem, 5vw, 3rem);
   --container: 72rem;
   --header-height: 4.5rem;
@@ -261,7 +261,7 @@ a { color: var(--accent); }
 
 /* 6. OM MEG ---------------------------------------------- */
 .about__inner { display: grid; gap: var(--space-lg); align-items: center; }
-.about__text { display: grid; gap: var(--space-sm); max-width: 38rem; color: var(--ink-muted); }
+.about__text { display: grid; gap: var(--space-md); max-width: 38rem; color: var(--ink-muted); }
 .about__text .section-title { margin-bottom: var(--space-xs); color: var(--ink); }
 
 .photo-card {
