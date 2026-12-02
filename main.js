@@ -29,7 +29,7 @@ const projects = [
   {
     id: 'stromapp',
     title: 'Reel Strømpris',
-    description: 'Experiment for å fine arbeidsflyt med AI assistert koding',
+    description: 'Experiment for å finne arbeidsflyt med AI assistert koding',
   },
 ];
 
