@@ -26,6 +26,11 @@ const projects = [
     title: 'Soundboard',
     description: 'Daft Punk-soundboard som spilles med tastaturet.',
   },
+  {
+    id: 'stromapp',
+    title: 'Reel Strømpris',
+    description: 'Experiment for å fine arbeidsflyt med AI assistert koding',
+  },
 ];
 
 // Ikon fra SVG-sprite i index.html
